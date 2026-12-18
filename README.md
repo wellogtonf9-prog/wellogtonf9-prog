@@ -25,19 +25,84 @@
 <td width="50%" valign="top">
 
 #### 📺 [Modo Séries](https://github.com/wellogtonf9-prog/modo-series)
-Um sistema que liga direto de um pendrive só para assistir séries, gastando o mínimo de bateria. Menu próprio, som em vários fones ao mesmo tempo, placa NVIDIA desligada e tela a 60 Hz. Feito para uma viagem de 12 horas sem tomada.
+Sistema que liga direto de um pendrive só para assistir séries, gastando o mínimo de bateria. Feito para uma viagem de 12 horas sem tomada.
 
-`Bash` `Linux` `mpv` `PipeWire`
+`Bash` `Linux` `mpv`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🗡️ [Abismo Eterno](https://github.com/wellogtonf9-prog/abismo-eterno)
-MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren. Com launcher próprio que baixa sozinho a versão mais nova.
+#### 💼 [Meu ERP Freelas](https://github.com/wellogtonf9-prog/meu-erp-freelas)
+ERP e CRM para freelancer: clientes, propostas, kanban, agenda, financeiro e geradores de orçamento, proposta e contrato em PDF.
 
-`Veloren` `Game dev` `GPL-3.0`
+`React` `TypeScript` `Firebase`
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 [Gestor IA de Instagram](https://github.com/wellogtonf9-prog/gestor-ia-instagram)
+Gerencia perfis de Instagram com ajuda de IA (Claude) e a API oficial da Meta, com controle de custo por tokens.
+
+`React` `TypeScript` `Cloud Functions`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🥚 [Codornário](https://github.com/wellogtonf9-prog/codornario)
+Controle de uma granja de codornas de corte: postura, incubação, lotes, ração, abate, vendas e custo por lote.
+
+`JavaScript` `Vite` `Firebase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏆 [Bolão PRO](https://github.com/wellogtonf9-prog/bolao)
+Bolão de futebol entre amigos com palpites travados, ranking ao vivo e resultados automáticos da Copa 2026.
+
+`React` `Firebase` `Netlify`
+
+</td>
+<td width="50%" valign="top">
+
+#### 💬 [KanZap CRM](https://github.com/wellogtonf9-prog/kanzap-crm)
+Atendimento de WhatsApp em Kanban, com respostas rápidas, anotações e alertas de prazos.
+
+`Node.js` `Firebase` `WhatsApp`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ✂️ [Agendamentos](https://github.com/wellogtonf9-prog/agendamentos)
+Agendamento online para barbearia: o cliente marca, o dono acompanha agenda, barbeiros e faturamento.
+
+`React` `Tailwind` `Recharts`
+
+</td>
+<td width="50%" valign="top">
+
+#### ✨ [Lumina](https://github.com/wellogtonf9-prog/lumina)
+Plataforma para criadores de conteúdo visual, com conteúdo exclusivo, níveis de apoio e painel financeiro.
+
+`React` `Framer Motion` `Firebase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🗡️ [Abismo Eterno](https://github.com/wellogtonf9-prog/abismo-eterno)
+MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren, com launcher próprio.
+
+`Veloren` `Game dev`
+
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
