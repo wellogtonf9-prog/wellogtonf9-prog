@@ -102,6 +102,42 @@ MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren, c
 `Veloren` `Game dev`
 
 </td>
+<td width="50%" valign="top">
+
+#### ⚖️ [Sorteio de Jurados](https://github.com/wellogtonf9-prog/sorteio-jurados)
+Sorteio para o Tribunal do Júri: importa a lista anual, sorteia e já gera a ata e os mandados em PDF.
+
+`JavaScript` `SheetJS` `pdfmake`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ [Justiça Popular Digital](https://github.com/wellogtonf9-prog/justica-popular-digital)
+Assistência jurídica gratuita para vítimas de crimes digitais, com site e painel de atendimento.
+
+`Vite` `Tailwind` `Firebase`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏛️ [Campos Campos Advogados](https://github.com/wellogtonf9-prog/site-campos-advogados)
+Site institucional de escritório de advocacia, com áreas de atuação, equipe e contato por e-mail.
+
+`React` `Vite` `EmailJS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚀 [Conta+ Marketing](https://github.com/wellogtonf9-prog/conta-mais)
+Site de vendas de pacotes de criação de sites, com loja, carrinho, portal do cliente e chat.
+
+`React` `Vite` `Tailwind`
+
+</td>
 <td width="50%"></td>
 </tr>
 </table>
