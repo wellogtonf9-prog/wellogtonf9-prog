@@ -87,9 +87,9 @@ Agendamento online para barbearia: o cliente marca, o dono acompanha agenda, bar
 <td width="50%" valign="top">
 
 #### ✨ [Lumina](https://github.com/wellogtonf9-prog/lumina)
-Plataforma para criadores de conteúdo visual, com conteúdo exclusivo, níveis de apoio e painel financeiro.
+Rede social de vendas: lojas publicam produtos no feed e os seguidores compram ali mesmo.
 
-`React` `Framer Motion` `Firebase`
+`React` `Tailwind` `Firebase`
 
 </td>
 </tr>
