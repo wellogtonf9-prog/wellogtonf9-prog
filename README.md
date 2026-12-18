@@ -124,6 +124,6 @@ MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren, c
 
 <div align="center">
 
-<sub>Feito com café e muita automação ☕</sub>
+<sub>Feito com coquinha gelada e muita automação </sub>
 
 </div>
