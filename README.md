@@ -24,82 +24,28 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 📺 [Modo Séries](https://github.com/wellogtonf9-prog/modo-series)
-Sistema que liga direto de um pendrive só para assistir séries, gastando o mínimo de bateria. Feito para uma viagem de 12 horas sem tomada.
+#### 🛡️ [Justiça Popular Digital](https://github.com/wellogtonf9-prog/justica-popular-digital)
+Assistência jurídica gratuita para vítimas de crimes digitais, com site e painel de atendimento.
 
-`Bash` `Linux` `mpv`
-
-</td>
-<td width="50%" valign="top">
-
-#### 💼 [Meu ERP Freelas](https://github.com/wellogtonf9-prog/meu-erp-freelas)
-ERP e CRM para freelancer: clientes, propostas, kanban, agenda, financeiro e geradores de orçamento, proposta e contrato em PDF.
-
-`React` `TypeScript` `Firebase`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🤖 [Gestor IA de Instagram](https://github.com/wellogtonf9-prog/gestor-ia-instagram)
-Gerencia perfis de Instagram com ajuda de IA (Claude) e a API oficial da Meta, com controle de custo por tokens.
-
-`React` `TypeScript` `Cloud Functions`
+`Vite` `Tailwind` `Firebase`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🥚 [Codornário](https://github.com/wellogtonf9-prog/codornario)
-Controle de uma granja de codornas de corte: postura, incubação, lotes, ração, abate, vendas e custo por lote.
+#### ⚖️ [Fluxo do Magistrado](https://github.com/wellogtonf9-prog/fluxo-do-magistrado-showcase)
+Sistema multi-comarca de gestão de minutas judiciais, com extensão que faz a ponte entre o PJe e o painel. Vitrine do produto, código de produção fechado.
 
-`JavaScript` `Vite` `Firebase`
+`React` `Firebase` `Chrome Extension`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🏆 [Bolão PRO](https://github.com/wellogtonf9-prog/bolao)
-Bolão de futebol entre amigos com palpites travados, ranking ao vivo e resultados automáticos da Copa 2026.
+#### 📚 [Trilha OAB](https://github.com/wellogtonf9-prog/trilha-oab-showcase)
+Plataforma gamificada e adaptativa de estudos para o Exame da OAB, com análise por IA do que o candidato precisa reforçar. Vitrine do produto, código de produção fechado.
 
-`React` `Firebase` `Netlify`
-
-</td>
-<td width="50%" valign="top">
-
-#### 💬 [KanZap CRM](https://github.com/wellogtonf9-prog/kanzap-crm)
-Atendimento de WhatsApp em Kanban, com respostas rápidas, anotações e alertas de prazos.
-
-`Node.js` `Firebase` `WhatsApp`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### ✂️ [Agendamentos](https://github.com/wellogtonf9-prog/agendamentos)
-Agendamento online para barbearia: o cliente marca, o dono acompanha agenda, barbeiros e faturamento.
-
-`React` `Tailwind` `Recharts`
-
-</td>
-<td width="50%" valign="top">
-
-#### ✨ [Lumina](https://github.com/wellogtonf9-prog/lumina)
-Rede social de vendas: lojas publicam produtos no feed e os seguidores compram ali mesmo.
-
-`React` `Tailwind` `Firebase`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🗡️ [Abismo Eterno](https://github.com/wellogtonf9-prog/abismo-eterno)
-MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren, com launcher próprio.
-
-`Veloren` `Game dev`
+`React` `Firebase` `Gemini API`
 
 </td>
 <td width="50%" valign="top">
@@ -114,31 +60,20 @@ Sorteio para o Tribunal do Júri: importa a lista anual, sorteia e já gera a at
 <tr>
 <td width="50%" valign="top">
 
-#### 🛡️ [Justiça Popular Digital](https://github.com/wellogtonf9-prog/justica-popular-digital)
-Assistência jurídica gratuita para vítimas de crimes digitais, com site e painel de atendimento.
-
-`Vite` `Tailwind` `Firebase`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🏛️ [Campos Campos Advogados](https://github.com/wellogtonf9-prog/site-campos-advogados)
-Site institucional de escritório de advocacia, com áreas de atuação, equipe e contato por e-mail.
-
-`React` `Vite` `EmailJS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### 🚀 [Conta+ Marketing](https://github.com/wellogtonf9-prog/conta-mais)
 Site de vendas de pacotes de criação de sites, com loja, carrinho, portal do cliente e chat.
 
 `React` `Vite` `Tailwind`
 
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+
+#### 🤖 [Gestor IA de Instagram](https://github.com/wellogtonf9-prog/gestor-ia-instagram)
+Gerencia perfis de Instagram com ajuda de IA (Claude) e a API oficial da Meta, com controle de custo por tokens.
+
+`React` `TypeScript` `Cloud Functions`
+
+</td>
 </tr>
 </table>
 
