@@ -77,8 +77,7 @@ Gerencia perfis de Instagram com ajuda de IA (Claude) e a API oficial da Meta, c
 </tr>
 </table>
 
-<details>
-<summary>Outros projetos</summary>
+### Outros projetos
 
 <table>
 <tr>
@@ -154,8 +153,6 @@ MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren, c
 </td>
 </tr>
 </table>
-
-</details>
 
 ### Ferramentas que uso
 
