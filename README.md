@@ -77,6 +77,86 @@ Gerencia perfis de Instagram com ajuda de IA (Claude) e a API oficial da Meta, c
 </tr>
 </table>
 
+<details>
+<summary>Outros projetos</summary>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💼 [Meu ERP Freelas](https://github.com/wellogtonf9-prog/meu-erp-freelas)
+ERP e CRM para freelancer: clientes, propostas, kanban, agenda, financeiro e geradores de orçamento, proposta e contrato em PDF.
+
+`React` `TypeScript` `Firebase`
+
+</td>
+<td width="50%" valign="top">
+
+#### 💬 [KanZap CRM](https://github.com/wellogtonf9-prog/kanzap-crm)
+Atendimento de WhatsApp em Kanban, com respostas rápidas, anotações e alertas de prazos.
+
+`Node.js` `Firebase` `WhatsApp`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ✂️ [Agendamentos](https://github.com/wellogtonf9-prog/agendamentos)
+Agendamento online para barbearia: o cliente marca, o dono acompanha agenda, barbeiros e faturamento.
+
+`React` `Tailwind` `Recharts`
+
+</td>
+<td width="50%" valign="top">
+
+#### ✨ [Lumina](https://github.com/wellogtonf9-prog/lumina)
+Rede social de vendas: lojas publicam produtos no feed e os seguidores compram ali mesmo.
+
+`React` `Tailwind` `Firebase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏆 [Bolão PRO](https://github.com/wellogtonf9-prog/bolao)
+Bolão de futebol entre amigos com palpites travados, ranking ao vivo e resultados automáticos da Copa 2026.
+
+`React` `Firebase` `Netlify`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🥚 [Codornário](https://github.com/wellogtonf9-prog/codornario)
+Controle de uma granja de codornas de corte: postura, incubação, lotes, ração, abate, vendas e custo por lote.
+
+`JavaScript` `Vite` `Firebase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📺 [Modo Séries](https://github.com/wellogtonf9-prog/modo-series)
+Sistema que liga direto de um pendrive só para assistir séries, gastando o mínimo de bateria. Feito para uma viagem de 12 horas sem tomada.
+
+`Bash` `Linux` `mpv`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🗡️ [Abismo Eterno](https://github.com/wellogtonf9-prog/abismo-eterno)
+MMORPG de fantasia sombria para jogar com os amigos, feito em cima do Veloren, com launcher próprio.
+
+`Veloren` `Game dev`
+
+</td>
+</tr>
+</table>
+
+</details>
+
 ### Ferramentas que uso
 
 <p>
