@@ -75,6 +75,17 @@ Gerencia perfis de Instagram com ajuda de IA (Claude) e a API oficial da Meta, c
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🦖 [DW4 Nativo](https://github.com/wellogtonf9-prog/dw4-nativo)
+Digimon World 4 (PS2) recompilado para rodar nativo no PC, em PT-BR, com texturas HD, controles de PC e online para 4. Vitrine, sem código.
+
+`C++` `Recompilação estática` `Netplay`
+
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ### Outros projetos
